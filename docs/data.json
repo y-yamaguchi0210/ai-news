@@ -1,6 +1,62 @@
 {
- "updated": "2026-11-28T17:19:16.022Z",
+ "updated": "2026-11-29T01:54:46.940Z",
  "items": [
+  {
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探りま…",
+   "date": "2026-11-28T23:00:00.000Z",
+   "cats": [
+    "biz",
+    "howto"
+   ]
+  },
+  {
+   "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "date": "2026-11-28T23:00:00.000Z",
+   "cats": [
+    "biz"
+   ]
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "date": "2026-11-28T20:45:00.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge AI",
+   "lang": "en",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've take…",
+   "date": "2026-11-28T18:54:58.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "date": "2026-11-28T17:46:47.000Z",
+   "cats": [
+    "biz"
+   ]
+  },
   {
    "title": "脱がせAI、EUで12月2日から禁止 日本のAIサービスも狙われる理由",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGcDEwbUdjaHFOSU1Gc0VULXNYSWo3LTNBWTZrV1g0OVFmOUtGSnIyOEQ3MTN2WTlkdzNORmNSTGYxRE9CVHVMV3lqVHNBUQ?oc=5",
@@ -4104,56 +4160,6 @@
    "cats": [
     "new"
    ]
-  },
-  {
-   "title": "【世代別AI検索 定点調査2026】1年で生成AIの“世代差”は24pt→10ptに縮小！40代「52%→63%」・50代「48%→56%」とミドル層が急伸",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGM2hwQVpVbTBCYWZZRnpmVGpidk9tZ21PeVZ3Y2pfNTJKcV94ZDF3QXBHOFc4WW9uSFp5Y29kUlFseDdtd1ZBN0NFZWwzNlNkdnNOSXR6Ym8xUHluQnl1RlI5NTNGcTBwN1E?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-11-26T01:00:03.000Z",
-   "cats": []
-  },
-  {
-   "title": "【AI活用で高利益体質へ】広告運用コストの削減支援サービス「baismart」を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBha1VidmVPX0F2Z3pyZWtadGdlRU1hX2VJS192cF9LbTlLNzdHNWFLX21tOW9BTmFTbl9BZUJtNk1BbEw2bnRkUkxQdzVTWmRGVmJDZTc0QW8xRXFQZFQ4RUx6YTU4TXAyRGc?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-11-26T01:00:03.000Z",
-   "cats": [
-    "new",
-    "howto"
-   ]
-  },
-  {
-   "title": "AI社員「引用寺 正介」が診断する「AI検索 無料診断」を開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZOFY4SkJmYy1SZEUzdmp5VU0wbGVYTDRGcTI4TFJHajBIcW83eUJ3VWZjcTdfeGkxTmtQdF8zeTh1c3h2TU9zd2VJdkl5YW9HeGtsUUFkSjdjQ3pZX0djQUtnUi1lN09WRkE?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-11-26T01:00:03.000Z",
-   "cats": []
-  },
-  {
-   "title": "生成AIの課題、セキュリティとコストをどう解くか―「ハイブリッドAI」時代の企業PC選び",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZeEVvYXZvSzY0SUFMT1c0Q2otR0RYUDZpczIxUTBYS3ZQUEpGcWd2RVlBMmI5TEx2T2I3dnlWY1JoWFJFcnlnQ3plVkN1M05RbkwtT1U0NmNVd1hyaXpuM0cydXBfdzg?oc=5",
-   "source": "マイナビニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-11-26T01:00:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "3割以上パフォーマンス向上したASUSのビデオカード「ProArt RTX 5080」でノイズ除去から4K映像編集まで劇的高速化を体感！ (1/9)",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45M3lhNDRBb2xUTFB1ZDJFWjV1SWxHQzlVcjY0a244YVNVTVhpS2Q2R0d2ZGU4WFZrWUlaVml5Z3JwQkozbzhYeG5nSVpSd0dSOXFFWGhud1MtYWswM3d3NS1GTGs?oc=5",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-11-26T01:00:00.000Z",
-   "cats": []
   }
  ]
 }

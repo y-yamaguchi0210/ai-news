@@ -1,6 +1,516 @@
 {
- "updated": "2026-12-19T00:09:26.089Z",
+ "updated": "2026-12-19T14:51:08.600Z",
  "items": [
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge AI",
+   "lang": "en",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the bigg…",
+   "date": "2026-12-19T14:00:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "GeminiとGrokが法廷へ、2家族が2日間でGoogleとxAIを相次いで提訴",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1NjWXFtVERsajI1YWpUM1dJYUQtYW1QR3hUS1Z0cDNqOU1GVE9wMDNKbXdYSVFZNXFRbHpNc1NuY1NPQkJvdW1Gb2dMUjF3YXNvdmRRTXlmWi1xX2ZVdmw4eFZlYkZPblJ2RlJGQ0VWQzZxS1pPNklXRWMyTlYwYk5kZnRoSGM?oc=5",
+   "source": "Pasquale Pillitteri",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T13:39:05.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "GPT-Live-1.2が登場、ChatGPTが話しながらカメラで見られるように",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjJQYng0Mkx6Vjd4WlR2c2owMUl5SXZJODV4WVZfdTl5SldrRWtZMWttd2NVWG1EYzJvREdPdzlBZXVwMXVsSEhxWmlrdEVTQ1Yydzk0cmxaQWVfaklGSS1EMDBiY0tvNVhxS2xmbXRtRmpROVVUYTVWa09Pb2NGRk10NA?oc=5",
+   "source": "Pasquale Pillitteri",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T13:37:06.000Z",
+   "cats": []
+  },
+  {
+   "title": "Claudeにクイック書き込み登場、どのアプリでも音声入力、ライブ翻訳も",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObHpxelItOUwtTTBWOVhJYTN4YXZNbmF0MWpEd3ZYazljRUJrYVZPMDBZNWVxN0dlaHlXMmQ0S3d4TFZNNGFSWlIwYm9FMzlFWndhSWNBT0RlN0c1OXIyZENIRWEyb05KRUtBYlAyMWlRNk5XaXRnSlhCajFpWGNiSGFnbThobDlDTGtVODZMNmFiQm5hbEE?oc=5",
+   "source": "Pasquale Pillitteri",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T13:25:14.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "ＡＩで業務効率化、中小担当者ら活用方法学ぶ 室蘭で講座",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wYW0tUTAydTluOXpmQjlUWEVxX0FWaE5aMGpXaXMtRVppY1Nka0tTNXg3blc3YjlRWlNjSjRoeHFEY0JOaFhtaG5FUQ?oc=5",
+   "source": "47NEWS",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T13:00:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge AI",
+   "lang": "en",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can r…",
+   "date": "2026-12-19T13:00:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZEhYYVJjajZWMFVTV3lwYXdKQkwyWlM0LU9na05pNnRMQ09vMkY3bFJYdGsyQWt4WklJZHp2ZHVROExnRmVlcDZ1NC1UckRlSGc?oc=5",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T12:30:00.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jXzJsTWVQdUlsaHloZHpYN0dkMzN5b2k2azlQMnA1UEJ4VkRLWm1iRmc0OFlHRkQ1eFVjcU1UOGlQODFCMk9JcEJwWmJkcVZnY0diMkF4Rm16SXRYdGdDelRhTzdUeEc5WkZmSzFFMm0?oc=5",
+   "source": "Gizmodo",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T12:30:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "メタ、Muse AIとの会話を活用しFacebook・Instagramの広告ターゲティングを強化",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11bm9mMUlVOXY3a2FhazVwaF9IQm16WEVPOTI0dWtKVmdGbXY0eUZGS2VoSW02aDZYWDRnbGpVV3VnZVRtQ0g5Q0tUTE5NcHNHUlhCRV85VnpHYVNFOGVjWklYbVBxX2xVZWpaeGxJY1U0SHdN?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T12:25:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Google、コーディング特化型「Gemini Helium」を発表…処理速度最大2倍、コーディングコストを30%削減",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yallYd0lEejlGb0JjZTViMFJUSy1aOENaRGpqMEpUdjlleFVWVUE4MHRuMHJ1XzZFaXpLS0FoQmVQenhuMjlST0JVb0l0QmRVWlkySHFza0E4b1BDVWtDODV3SQ?oc=5",
+   "source": "재경일보",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T11:45:10.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "小規模な資産管理会社における ChatGPT、Codex、dot の活用法",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQanlIVmZBTUIzNWUzTVAweUN6Q1hsc2kyYmNOZWZET2xwV1hPUFZidlFyQm9JcGU3b0R5YjdtQ2xEejR6dTFKRkxJQkZHZDhKa0QzQXNndVhsN2ZhZ19uWUFyU1VyRnlkVnNFQVN1UTZSdlBjVGE3aExqc0haUUZfZkxWQ1E1Zw?oc=5",
+   "source": "OpenAI",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T11:22:34.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "【調査レポート】スキンケア選びのAI活用は「20代男性」が先行！5人に1人が購入直前まで相談 〜男性は「無駄な出費」、女性は「肌とのミスマッチ」を回避〜／マクロミル",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnF0OTItSmJfVGhIWUVCdE1EWlRKbHpUMDN3MmJtcVdEMUxyNm56clZFTm1ObVBiTm4zb2xMUEMxYWxrTWMzMjVETXVLR0hCSFpWcXB0UGlHT3hPNWtiLVRVelJFQVVSQ3NNeXdWc2duUVl3Qk9SUzNIZ2ZrTlJkQ2djSndmbW5M?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T11:17:11.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Claude Code 2.1.353 MCPスキルと多数の修正",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vQmUwdFVnYmZTX3k3WktKWVdtbkNnZ1kwZGlrdTF0RktnbVlMYmwxZ3BhNWpUZzU5WW5GOUtMM1FYcEM0M3N5SEJvOHl3cXlyUXFpdWJyd1B4enJlNndIVWxLY3Q4RERJcm1RZXdlSHRZazh2XzRtdld5Qkh2eTg?oc=5",
+   "source": "Meteora Web",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T11:15:46.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "ChatGPTの新音声モデルGPT-Live-1.2はカメラ越しに見て自分から話しかける",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTdKNVM1VEtfaDI5RzVlLUxOYU0zV25RZDZXS3NxeVRvRFlTRHlfOGJka3N5ZVhQQ2pHVDhfN0R4c1M3QmJJNkU2eHJfMzdZaDZzYWpYWWd0N2hUNTVVaFBCYkVpSFRwRGptOUs0MVBmckY2S3VudE5jMWRlamZiNlBodF9LUDUwRS1RbXNZNWpUcmlrV3ZlYkt5djJfOXR3dklQT2F2MU8wNDBsUUpyeGpBVFpHcFNLRmhEOQ?oc=5",
+   "source": "Martin Cid Magazine",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T11:15:20.000Z",
+   "cats": []
+  },
+  {
+   "title": "今やF1でもAI活用が必要不可欠……アストンマーティン、風洞データやライバルの無線を爆速解析。ニューウェイ「皆さんが使っているAIとは違う」",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZktlLUFnQVBHQmVoak5TRzNyUmdETW5HbkJMUWFoYkxlbEI5WWE0cTJTYVBxdFA2V3h2OFBkbm1uQTZzZ0ZrQlFWR0dCWlV2YWlkNnBFWVRpM3BHeGdlbkZfcXMxaVVVOU5jNmpHTFpfcTNUMEtWSU0yZkstSlhOTkpjX0d1WG82X1I5VzJ6UUNEelRjSG9vWlV5RdIBlwFBVV95cUxONXlOOXpXSU5ZMFVMVnF3NTFGd3I1My0zTElfWjNjY2F0ZjNKdGl2T21rYUJYa1hKZkVzN3dOalgzUVRpSnZmWW5VVFhIVzRTSU5FSkh4OTB3bUhrcGQ3NHRzU21jRU93d2ZteDkwN1ByMERJSjNZSVVpZUZsaTY0bC1CZzZnWXdUYlJlLWpkOGFEY194eHRF?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T10:23:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "DXC、Claude Mythosを基盤とするマネージド・コード・セキュリティ・サービス「Frontier Code Assurance」を発表",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlFMbWdWa1dlVU9na2EtaEVBVlpWMzVDZDBnZnVYTlFfRnMxb0NOREI0U25seXNFUkcwYXNJLUJYcDhYemFkUlpHeVk5XzRNUnh6QU5YRjlTOXNRdFhGYm5mWmJ6MzAtTWN1Q24yZGdiZXFJQ2lteVd5cENRUERMSkJBaFZnN3Vk?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T10:01:20.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "Claudeのユーザーは、まもなくAIを活用するためのさらに多くの方法を利用できるようになります。",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3NvU3dMX25zbXdGNDFULW55RjY0UGxZMXEzN2RscVd3bkNfLUtDa0gxOHI0eDM5REZJQW5kaGctdEhLbGpyVHNGc0JLbURwZ0IyUVhfYWJZM0lXWlFuWlRYS2EtNWl1eTFOYkkxX2dPYVQ5NG1vTV9mTEZGQ1ROZkhxd053TW5ud0E?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:55:51.000Z",
+   "cats": [
+    "new",
+    "howto"
+   ]
+  },
+  {
+   "title": "学校におけるAI活用：教師がテクノロジーに依存するのを防ぐには？",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUxFa0NTcHctRkRmeUFrdnF1cGwtV1JJT0E3OEdBdmV5alo5emx3VF96aUlGbkFBcEFFRHcwM0FYNXRVZW4ycVkzSTEzbTZobnhDUDdFbHNtaFptMlRxTVVhLTh2dnZqUUhhVjV3c3d3V0MxMWJCMVotei1qUElDZHk2ZUxsczVQdG40MTREeElIUjA?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:43:41.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UR250MUxScnJUamd0RmRRNTFaQnQxeWR3NHVya0pPR0RlOHBYVURJNjkza2dqSkpzWlRDeUtTSkloMnFzUVNid09ZM3V0bV9XVzNraFJnRGttN1hYY3Uw?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:41:28.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "Gemini Notebookを使ってPDF形式の講義資料を数ステップでマインドマップに変換する方法をご紹介します。",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREhRUmQ1ZTBLWDJ6cHRpaThvQWNlOEM2Yi1QN2dfUGlzLWFFVVJjd3l6dW1MMWVXSS15cmtfM2gwNFFvRjRqbkItVmJpeEtHRDdyNkdqbkpEbWw2WVpTbDZNekJUekxQZEdyN1NmM1FhbU5DU1dWM05YTmQyR21lUXBCTWpGaG96Nk5EdThyem1aX2s5aUVPWk1ua0NfM3M5S25GTkZn?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:32:09.000Z",
+   "cats": [
+    "new",
+    "howto"
+   ]
+  },
+  {
+   "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOYWJZZ2hVMkhXVW9KRWNqNk5LZTNkekxmR29OTE90Q0ZEWEdzMy1IeThMTGZ2SG5ud3d0LXpJYWh6c1pGZkxLMHhodVk3Z3VTM2pkanUzOTFHdm9JS1B0RFJOQ3I?oc=5",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:30:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "AIコスト増大に悩む企業 月90万円、利用制限も",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rTGVXUkc3SHVRTUJBcVE1SjlBQXRZWjhKaDNJdTg2c0hHT0d5X29MMjRvb1F3a3NpRVpUaUptSnBQTGo5ZkVRVDNXVF9xZWJkSFpoN204SkpIVmc4MmEzRXVNM0hrZFlCd3pRVUtkNNIBdEFVX3lxTE9XcFdHTUVZUUEwQlQwbHNDNGV2NDdIeG5haXpTZk1zT1ZyVndOU240SmJVQ1lObExmbUZGcjZQNVJLWlNBcnJtTlpFNW1KZXFNUkpYRUpvY2l1ekxpRzZ5TlJUaDlwbldzdG5QMEtGaS0yeE5o?oc=5",
+   "source": "Infoseek",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:25:51.000Z",
+   "cats": [
+    "biz"
+   ]
+  },
+  {
+   "title": "ＡＩコスト増大に悩む企業 月９０万円、利用制限も",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ndHpwd052VGJmNllneWpmLU00bWoxV0cyYlUzQzFZclR5RnFldDZXeWUwQWxocENQd1Q0TWdvVnY0VGowMDdPOXl4OUE0QQ?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:25:00.000Z",
+   "cats": [
+    "biz"
+   ]
+  },
+  {
+   "title": "Model 7 is out of control...",
+   "link": "https://www.youtube.com/watch?v=K2axD5iV1TA",
+   "source": "▶ Wes Roth",
+   "lang": "en",
+   "summary": "Try Grok Bot: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth Build a three-Bot finance desk in Grok Bot: With G…",
+   "date": "2026-12-19T09:17:53.000Z",
+   "cats": [
+    "video"
+   ],
+   "thumb": "https://i.ytimg.com/vi/K2axD5iV1TA/mqdefault.jpg"
+  },
+  {
+   "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+   "date": "2026-12-19T09:13:57.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "マンガ家がAI活用の告白 “先回り謝罪”の背景 #エキスパートトピ（河村鳴紘） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFR0VXVPOWs2QmpNaF9Da0o5ZXhzMWVFa2dIb1VTQzhVQ1JOZWlyMmF1ajZGZVVDSHRGblVoTzM0OEMzUUY5TjhCYzgwbG5IYzdkQ2hDR3JLMzF3Z1VZS19iWm5BWTZVRFp6SVc4ZFJyaV9kMS1zODlTcWJlME1aNGk0azF2YURL?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T09:01:11.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "AIガチ勢は何のAIをどのように、どのくらい使っているの？",
+   "link": "https://www.youtube.com/watch?v=MmEP2sRb9cM",
+   "source": "▶ KEITO【AI&WEB ch】",
+   "lang": "ja",
+   "summary": "「KEITOさん、普段どのAIを使ってますか？」とよく聞かれます。僕の場合、、、 ▼KEITOへの質問・動画のリクエストはこちら https://ktlog.net/ask ▼KEITOの公式LINEはこちら LINE：https://lin.ee/1krnxOu ▼プロセボ｜AIコミュニティ AI活用を実際に操作しな…",
+   "date": "2026-12-19T09:00:13.000Z",
+   "cats": [
+    "howto",
+    "video"
+   ],
+   "thumb": "https://i.ytimg.com/vi/MmEP2sRb9cM/mqdefault.jpg"
+  },
+  {
+   "title": "女子学生はマーラータン、会社員はChatGPT…変わる固定支出、消費者物価指数に採用",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CemQ4NGIxSjVzM1plR1FWcjBSWEkweFg2SWJTR0hNdjhRY0FDamt6Yks4aGNhX1pCbjkzbVoySTQyczVkSklGa2dCdnBsSndJT3c?oc=5",
+   "source": "매일경제",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:54:09.000Z",
+   "cats": []
+  },
+  {
+   "title": "ことしのテーマは「AIなど先端技術を活用した有害鳥獣対策」 21世紀県民会議で国会議員や有識者ら提言",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlYtUE1kTlZJTjZyRDlkMjk1NVRNem9kZ1hMQ1BKdU5WMkhhZmQ4V2tpa0Vtem9HeW04bGh3Y0FjYk1IRGtveVFmSnhNRXdwdS1tNEtpdTM2UnNISGFnZWp3U0I2ZXJUUUtBdXY4MnNUVVlFWk5ZUks5RE5GdjJMSC1Cbko5c0k?oc=5",
+   "source": "日テレNEWS NNN",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:38:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Claude Codeのmodを導入して自作する方法、手順つきガイド",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcHlhVmowNTE2UXo3dHhWbWJYRXpQdzZsbVRIWk9XVTZPR2ZpbGFLUHVicjY4RDI4SS01MkcxbkstQThCLXljLVpNSGNVNnNvaWhxeVIta0VqZTBWd0wybEhKY0tLSXcwM082SlkzZUJUZXZjaDdLaGxRT0YxRm5hZTdZcVg0UQ?oc=5",
+   "source": "Pasquale Pillitteri",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:22:05.000Z",
+   "cats": [
+    "new",
+    "howto"
+   ]
+  },
+  {
+   "title": "ClaudeがAIの作り方を教えてくれなくなる――Anthropicが次期Opusに課す新ルール",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YNk9TcDd4U0IwWGdJejgxa25BdHBaZFlSTW13Nl90LWFWTmdSRmVZVk11VFdiWjBZU0ZwdWJfRjJPdw?oc=5",
+   "source": "shiritomo",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:21:26.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "【Ippu Senkin✖️観音寺信用金庫】閉域環境のオンプレミス型生成AI「Local-Chat AI」を導入 2027年1月より運用開始",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LWDNDdTFaVEJYMTRQQmxRRXB5ZVFqZ3lHR29kNkJaM0RSV1VzeExlQ0ExME5EU3VkU21fa0Nyd0IzSzdrWFBNdW94eXpmQ3dpWUlvbGV3ZTB5azZUa1lMMw?oc=5",
+   "source": "かがわ経済ニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:02:08.000Z",
+   "cats": []
+  },
+  {
+   "title": "ワールドの「AI利用ラベル（SDK 3.10.7）」入力ガイド—4つの区分と詳細欄の書き方",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42LXEtWUdHOEJpMUg0SXlZekhoRHJ4MDExdkp5dzFpQkZtYnZqVVVzRXUwOTB5ZmFWb05wdTFybHIzT3RhQVJqNUVCQnlrQQ?oc=5",
+   "source": "メタカル最前線",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T08:00:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "子どもがAIを直接使わなくても影響、国連AI科学パネルが10のリスクを整理 設計・導入段階から対策を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSVlwQ2FocDZVYWZvMFFJUzRzelNwQ0pSRVAtQXp4cVVSenIyNUZBdTQxamNZOW9ERmFtdWNoaE5MSmk1US1ZRHBnWURmZVBoX3ZMRllodzVBcTZWRGVlUTQxZTctZC1Tc3VNNg?oc=5",
+   "source": "Ledge.ai",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T07:58:34.000Z",
+   "cats": []
+  },
+  {
+   "title": "プレスリリース：建設会社の社員向け生成AI研修「Claude Code研修」、12月に第3回以降のカリキュラムを改訂。実習ごとに建設業の見本の業務か自社の業務かを選び、全5回で業務1本を自動化まで仕上げる（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcEF2SEN3NVJ2R3VkVFdtODFMNmliTnNieExsM0gySC0wMnM2bi1TTGpuY0hDOHFrR2QzM0kwSXR3dnBzN0xrV0FVSllrRVVvMC1xNlNFMjRWRUpleEJMWV9EWHMtNWNC?oc=5",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T07:52:36.000Z",
+   "cats": [
+    "new",
+    "howto"
+   ]
+  },
+  {
+   "title": "グーグル、1カ月前に出したGemini HydrogenをGemini Heliumに置き換え",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSDFSZGdWZXh2ZUVEMFV3Y0V3R19WX25zWnNHdHF1SllZSUJlRHBudE41MXRXeU5kaDlhM29KSUcyYVNhdkt3TWpNYlNYQWp0MzlRVE1aQURieGFRRTV1TVdvUHM4SjBqWmh1NGwzLUZlZWw5aC1Vd091YmExYW1UNlJhNHhJR3BUTFh1S1RFUFVrVHM0Y0FzZVRBZVpsUmVZeEhFSmlhVTV3WF9VaHByam5BS0lGWG1Nb1NGSmRkMGpDVTJxQ2hpRGN3Sk85aEVKLTdZMU14eU1TaFJDSENGZl9yM1MtTGpXbmMwV2VjUG4wMFVlZEt0QmdnN0tZVzVqSm5WUV9GcWhwM1E?oc=5",
+   "source": "Martin Cid Magazine",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T07:15:35.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "クァクチューブ、旅でのAI活用に強い拒否感…結局対立『地球マブル4』",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDZvRDBOTFVNUjlhcE9RMXp6XzNNNzc3emNfaDNnMzlJYUZxUkZXUF9nbXRPRkxKMDJIaVF5QkRFNV8tUFhuRkdVNGhGM0R1S2RNY25LSXF6bkZ4LW1Ncko3aV9yN2M4R2JQVXF5M0FCdWxVUW5jei1JVkdJWEhXWGtPV0xkbE0?oc=5",
+   "source": "조선일보",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T07:03:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった (ライフハッカー・ジャパン)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3NpU0ducmtWQWtITDhlMTBVZ1I3dUhYQUVtRHNsYTVYNXkwbElPcUVCLWMxbUM3bnRvMmVrUTdBaHl6c3dwWDhwR2VMS0FtaTNxN25LNmg0YzByYTBaNGxaUU9nTVd3cDExUW80Rk9GdGkyWUtqSG5ZclE0U0dxbS04VWtKei0tejZ6UjlB?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T07:01:02.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "【今週の話題のゲームニュース】AIを活用した個人開発ゲームがSteam世界売上ランキング1位に！現役ゲームディレクター&プロデューサーが読み解く注目ニュースTOP10｜梅田慎介@AKIBA LOST ディレクター兼プロデューサー | IzanagiGames CEO",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RczZUNDYxeGZPOFhZMTlOemFTUlVPX05uQ05oR052Z0NvVFFJRUJfS2QxWHVhT2ljNGxpNVJUQTJhN2xNV1NSa05ZSHFqMXB3MDBpa2xB?oc=5",
+   "source": "note",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T06:20:58.000Z",
+   "cats": [
+    "biz",
+    "howto"
+   ]
+  },
+  {
+   "title": "ChatGPTがApple Watchに対応―AIエージェント「dot」と腕元でメッセージ・音声通話",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54X3pDdFMyRmo4UWNqNUNKcHhvajh0azE1WEFpcnI0c2RITDZrRnJGSy1nUWVLcGNoRHpmZFV6ZGt4MTV5cDZwT3A1TmU2LUZZMVVrNnhsOVBWX0U4VFJzd2xWONIBaEFVX3lxTE1QMzB3dHVpaDBhVENIWDJ6bW9VYWxXc0YwUThCMUR1NDlRM0lnQTNIdk1wRy1SSVY3OTg4MExJWUEzQ2JpUlpVS1NkaEU3WlZ5dDc1TmhmRGhRd1VwWWkyamkwMXZvamZo?oc=5",
+   "source": "財経新聞",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T05:59:08.000Z",
+   "cats": []
+  },
+  {
+   "title": "KINETIC LAB-Link 音声AIコーチ(Gemini LIVE)を2027年1月15日まで期間限定で無償提供",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtVU5zX0NBNFgwRTk3dHgzSC1qUURvblpscXBiSlF4OGdmYlJoNGFWSmdZb1VKcXNad0duY01wSmcwTE56RmhQYXYyZkJqZXU0aGZzTUdGR3JMWENTczg1ZHc0TnRsT2RJRTNvYUN3?oc=5",
+   "source": "www.tv-tokyo.co.jp",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T05:51:55.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場（窓の杜）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxQmRwU2V1VWphUTBsYzkxcUVrOEw2V2o5RVVudlJhVGFpdW4xWFc4bFhabFlxb2JHNVN5YTVMSm9WMk5aekFwa056RXE3dmExVk9QX2pfSEt4bktoTS1Jc0hnLTRRc2wxaXU1YWRydkZ3ME9IYWl0eGNROXAwSWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T04:26:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEalUybWV1SnkybnRUc0dZSHJGVklDckpkRFVEQi0tNjZoLUJuUll1UnJheGU5YXpxcHc4STdaTGVZSVRSSTB6U2xGZGloTExHYkJ2NkZuUG9lSmdZekk2dlhCV0g4dHNXZS1UQ2F3?oc=5",
+   "source": "au Webポータル",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T04:06:45.000Z",
+   "cats": []
+  },
+  {
+   "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差…",
+   "date": "2026-12-19T04:00:00.000Z",
+   "cats": []
+  },
+  {
+   "title": "Anthropic、Claudeの安全境界を厳格化―次世代Opusで大規模言語モデルの事前学習研究を遮断",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdXZSc3E5c24xSE9mUmVOekRweFZoTC1SVzhVQm1KMmhTTUpNa2syOHdtY1dsc0Q0MFBfeW9Edkw0YUpfc1M5WGRmMUtYdE9rTHJmc2NyejlXQzJ2QW9LTVFFelBndzdPMVV2Sk1mckMtcVR5?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T03:55:00.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
+   "title": "「AIを知らない女性はわずか10%」なのに仕事での活用には差…30代以降に広がる“AI格差”の正体（みんかぶマガジン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acmdFMmhFSUdrNjNzQVA3T3VMZGFxZTBHWldyWmRfM0szbUJmSF9lWmdRajNBQzEtS2pPbzdrZEh5S1IzeUFicmdxOXQ2ekV1cE43VWx3aDRDd1dPYlVnWGNzZlFUVmlFd2JXSjc3U3BvcW9SZW1HRnRWYnM1YmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T03:10:00.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "moomoo AIを活用した分析と戦略",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2FReE5JLTdLdXZvREJuSGFmRzR6R2VOMWh0LUxRTEhobUdDcFhWbjNld2hHTVZLQm05T241RERNN2R3Y09PQVJ1YjNuU01tS09XZHdUUXc4am9ObUdOUnVSOVZJTDJhWDU5SE5SVVVEdkxaeXo5T21BMWQwQmZSVEtTVGNiTDBTR19RbXduVU9HN1FW?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T02:45:29.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
+  {
+   "title": "「建設分野におけるフィジカルAI活用最前線」と題し、国土交通省 能登 眞澄氏/戸田建設(株) 斎藤 寛彰氏/(株)EARTHBRAIN 大場 重生氏によるセミナーを2026年12月18日(金)開催!!",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4SVBYYWlXZUI2bk05NVNDVTNMZm5YM1hHZlQwclFMZGV2ZE9RU1FVSTZTRm5JeE9rcGxERTJLM3ZfNi1fRDc0VW44Uk5ZY2hNTmVmY3pQMkR6dE85NVd3cGdJcnRmMGFiRmlXM3hB?oc=5",
+   "source": "www.tv-tokyo.co.jp",
+   "lang": "ja",
+   "summary": "",
+   "date": "2026-12-19T01:23:30.000Z",
+   "cats": [
+    "howto"
+   ]
+  },
   {
    "title": "リアーナ自宅銃撃事件、被告はChatGPTで住所を調べようとしていた",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ucUZGd3lWQVkzaXhJME9qRzZDYmlPQ1Fvbzk3LTNZZFVmNUFlZDctWmViN25DTUV6SFZ1WHAxWnFRVWQ1YzBz?oc=5",
@@ -162,6 +672,17 @@
    "cats": []
   },
   {
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge AI",
+   "lang": "en",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope…",
+   "date": "2026-12-18T23:04:08.000Z",
+   "cats": [
+    "new"
+   ]
+  },
+  {
    "title": "「学校で生徒にAIを使わせる国」の共通点は“出来合いの答えを提示させない”…では、敢えて“禁じていること”とは",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YzhCZWc1bzBObDlOMnRTZlBQaDJwemVFXzR3NG9ONWlDWlVFclBqZXFqelFSVzdacnFnVms5UGhxMXJUc2xmcHN0OHdwb3NMQ0JMQ0VqMW5sVUhxOVBz?oc=5",
    "source": "デイリー新潮",
@@ -239,6 +760,17 @@
    "date": "2026-12-18T22:43:42.000Z",
    "cats": [
     "new"
+   ]
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge AI",
+   "lang": "en",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of A…",
+   "date": "2026-12-18T22:37:33.000Z",
+   "cats": [
+    "biz"
    ]
   },
   {
@@ -409,18 +941,18 @@
    "cats": []
   },
   {
-   "title": "山口フィナンシャルグループが「文系ＤＸ人材」育成へ/山口大学で特別講義",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50cjZQYzFkaWNTbjNyNXA3RkZPSU5qN2ZRbFZIdzBHOGh1N1dpaDVveHZ3anFaRTdkT2RteDAzcEpjUzRBb0RTTW16bWNuWmwwU21NYnhvVUQyc2NwRzVSZWdDSzBGRHBudVE?oc=5",
-   "source": "山口新聞 電子版",
+   "title": "発達凸凹の子をAIで伸ばす 得意な「論理的な整理」で学習支援 [大学入学共通テスト][AIの時代]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94c24zUlBKLTRILVM1LXlvSkNialB3SVpIMHBmMlN2eEVkanZpSW8tV18zaFNtUDI5dlh0cmtXZjlVQW9LNC1jc2RKbTFQTXZhLWZVcU5BbXhrUllCUUc4OVZCaWhDa3c?oc=5",
+   "source": "朝日新聞",
    "lang": "ja",
    "summary": "",
    "date": "2026-12-18T21:00:00.000Z",
    "cats": []
   },
   {
-   "title": "発達凸凹の子をAIで伸ばす 得意な「論理的な整理」で学習支援 [大学入学共通テスト][AIの時代]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94c24zUlBKLTRILVM1LXlvSkNialB3SVpIMHBmMlN2eEVkanZpSW8tV18zaFNtUDI5dlh0cmtXZjlVQW9LNC1jc2RKbTFQTXZhLWZVcU5BbXhrUllCUUc4OVZCaWhDa3c?oc=5",
-   "source": "朝日新聞",
+   "title": "山口フィナンシャルグループが「文系ＤＸ人材」育成へ/山口大学で特別講義",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50cjZQYzFkaWNTbjNyNXA3RkZPSU5qN2ZRbFZIdzBHOGh1N1dpaDVveHZ3anFaRTdkT2RteDAzcEpjUzRBb0RTTW16bWNuWmwwU21NYnhvVUQyc2NwRzVSZWdDSzBGRHBudVE?oc=5",
+   "source": "山口新聞 電子版",
    "lang": "ja",
    "summary": "",
    "date": "2026-12-18T21:00:00.000Z",
@@ -854,7 +1386,7 @@
   },
   {
    "title": "【参加募集】光・電子技術活用セミナー「仕事で使うAI最前線とフィジカルAIの現在地」",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXN2VkNxYUExUC02ZGZWQi12WDVieXZ6Z2QtVlQ1bEs0NXRKLXBFUEVuRXY1SE1oWXZHTGhsQUpYTjNTQkk2VDZuU2tUdlFOZndSN1FldTB3WVlOVDlsblNZVllUNmdydjFSZjF6WFh5eVRaUmtCaVVmeHpiaWhocUdoVGV6anht?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTY0bGc0Wnd0Y2tiS1Q5M1ZYZEZGNmp4R01fcy1hRWpCRWpfZVZqWDdfTzltaEkwWFR3cF9LRDdwZDVXR2JWUlpBc0ZMeDdWNjAwNEg4Xzk1a05Rd004YkZuVXpjZ2JFMWhmMHZFbVpDUXBjVVhidUhwNlFMTjNSMjlENU9BOENQeXJYempqOUJaSWZ3OC1rVW56RjBraUlFRUV2TlpaaF9LUzQ?oc=5",
    "source": "静岡県森町",
    "lang": "ja",
    "summary": "",
@@ -1175,17 +1707,6 @@
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "date": "2026-12-18T11:30:00.000Z",
    "cats": []
-  },
-  {
-   "title": "【調査レポート】スキンケア選びのAI活用は「20代男性」が先行！5人に1人が購入直前まで相談 〜男性は「無駄な出費」、女性は「肌とのミスマッチ」を回避〜／マクロミル",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR1lxVkRsUEdjbTNJU21hOXZOYzc4S2RzSk5lTXdyaHF2NXB1QXI3NDNBeXdRdC1ySzJNaGZvYWRqS2lKckV6XzZCaXBVbGRBMktFYjZYX25EczJXWlItWnhlQ1ZEQzdYZFFkc1hHSzUtQ3VDZnd5Q3huNUFNRm5FSk5WRldocEZM?oc=5",
-   "source": "北海道新聞デジタル",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-18T11:28:44.000Z",
-   "cats": [
-    "howto"
-   ]
   },
   {
    "title": "「こんな映像をつくりたい」を、AIに伝わる言葉に。Newtake、画像・動画からAIへの指示文を自動作成する新機能「プロンプト逆生成」を搭載",
@@ -1897,13 +2418,25 @@
    ]
   },
   {
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI News",
    "lang": "en",
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "date": "2026-12-18T00:00:00.000Z",
    "cats": []
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI News",
+   "lang": "en",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "date": "2026-12-18T00:00:00.000Z",
+   "cats": [
+    "new",
+    "biz"
+   ]
   },
   {
    "title": "Market beyond your means",
@@ -1917,16 +2450,13 @@
    ]
   },
   {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "link": "https://openai.com/business/customer-stories/qodo",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
    "source": "OpenAI News",
    "lang": "en",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "date": "2026-12-18T00:00:00.000Z",
-   "cats": [
-    "new",
-    "biz"
-   ]
+   "cats": []
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -3697,539 +4227,6 @@
    "cats": [
     "new"
    ]
-  },
-  {
-   "title": "Gemini、最大5000万ドルの調達を計画──ビットコイン売却の可能性も示唆（NADA NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12WVFXR0dNR0hGVGhYbGZkWmY0cWhkT2stWGJ4Q1E4bml0Nk9WbFFkX2t2WVVFLVZqQlE1NTIteTNKb1QtSERrYmFTY192a0J1dHF3Yng3czdCVjBEMW9TQkNiaUVYVXNMUXh0N2RNWXY1aloyM1lVLTRhVnVDdk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:45:00.000Z",
-   "cats": [
-    "new",
-    "biz"
-   ]
-  },
-  {
-   "title": "Sign in with Claude",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6RWtSNllPTDc3LTUwcDJ6TE4wM0Q5Y194V0VVN1BuRUlyd1RHdmNSaUNtakpubVhQVDFsLWZBdDZ5WEc5QkJsY292RDVZU05rTThKc2UwRHh3Rllaclo3elFZWTZQN3dpX3lYa1NJbnJ2YVpkX3c?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:41:27.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "FOLIOHDが新規上場＝AI活用のロボアドなど提供(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTJkVDh4OXc2TnJQR1JMWTA1TldlejlNdlRhSXJCTEdBNU5DREwxZUloTEE1V3h3OVdCWWZDWWd5WHVZMXdMdi11cVZfMDIwRW96SlZ5UnVDSG83OVhiNUdWOUp0MGlucmdvOWV6RUR1ejlkU3M5bGZHRDBocmlxSXowRldvems?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:32:57.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
-   "date": "2026-12-17T08:30:00.000Z",
-   "cats": []
-  },
-  {
-   "title": "Meta、音声付き動画を最大30秒生成する「Muse Video 2」発表、複数の場面をつないだ長編にも対応 画像の「Muse Image 2」とともにInstagramやAPIで提供",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yLWRMaFdiNl82cTdOZ1c5UTVXYTFMZ25qVjNaYXBEU244cmJSZTB4LUtrTmpKZjFsSU1Fb3B4MVZKOTZ6UUFxQTE1N3pGclpuUkdoUTNYc1ZQQ1lPYm5jNm9VUnA1YjQ?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:28:05.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "日本企業はAIの予測不能な挙動やセキュリティ脅威を課題視──Dynatrace調査",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2VzlodU5VOXZVYzdLUW90YXIyTWtFbGxDRGtzeUdxXzBWT2piYm9MSGhKbE1DQkViUDltZjFVWHc4X2pkLUozY21TWm1icEJROV9FV2VR?oc=5",
-   "source": "EnterpriseZine",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:24:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "教員の業務負担軽減へ AI活用の研修会 栃木 矢板市教委",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtblhGMDR1bmd2bjFtVDhkbDd4bklsT3Zoc1BuS0FQR1VQZERTeWNYOWJKR2RmQkwyMmhhU2d4MzVScEMyeGVHU2RsUWg4blRxSVVKeWdMRXJ2SlAtOFlZ?oc=5",
-   "source": "NHKニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:20:23.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "YouTubeでAI動画チャンネル収益化停止相次ぐ、クリエイターに打撃",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBISWJSa3Y5X0ZaRFhjMHJRMmN4YWk0UkxScHNfX1E2WWRHWTJFZVFsbkVDbUdzbVE5N2tLUTlKQVBDZUgyb1pzYXBYaklfSjJ6bkk1WThlaw?oc=5",
-   "source": "X",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:16:06.000Z",
-   "cats": []
-  },
-  {
-   "title": "AIエージェントがDXを「吸い取る」 解雇できない日本企業を待つ悲惨な未来",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cb1BrZDlpYUpzUXBqaWJqMWU4WEQtdk51b29FdUREWTlybl82Ukh5U3FHZnJBOFhPSkJweUlOX19nYXdQb19Sd2lNRmMtYmdxX2JDa05JUVdLYktMVVN4VTNXSzczaWc?oc=5",
-   "source": "日経ビジネス電子版",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T08:00:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "開業医の54.4％が業務でAI活用 広報コンテンツ作成が最多、電子カルテ作成・要約にも ギミック調査",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1VlRuU0tNTUF4eURDd21lZ1hGczFrOFU0VWNtQk5qNExpRTZCbmxSeUx3Z25QRDZtMWwzeTlkeGY3Z0dRc2F5a0dOd3VNdzI2czZpa1VBQQ?oc=5",
-   "source": "医療テックニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:57:47.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "Google's Gemini Titanium is WILD...",
-   "link": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
-   "source": "▶ Wes Roth",
-   "lang": "en",
-   "summary": "Try leading open models with $5 in free credits on Crusoe Intelligence Foundry: https://console.crusoecloud.com/request-foundry?utm_source=wesroth&utm_medium=in…",
-   "date": "2026-12-17T07:52:46.000Z",
-   "cats": [
-    "new",
-    "video"
-   ],
-   "thumb": "https://i.ytimg.com/vi/gZdKl3qxFuo/mqdefault.jpg"
-  },
-  {
-   "title": "SHIFT、生成AIでNDA審査の約7割を事業部門内で完結 判断基準の共通化で審査期間を半減",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oZzcxMkxKMUdwWFBScE5DSGZGbmtIc2FwOWlYbGgzc0tPaGhkbDJWei1DT3lmSWRnSmJjbWFic0VSa3l1UHgxbUF5RVlOSDduN2RuWXQ2bXhhRjFMcWFFWE1Vb3k2Zw?oc=5",
-   "source": "bp-Affairs",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:50:43.000Z",
-   "cats": []
-  },
-  {
-   "title": "Photoshop 28.1 がリリース！生成 AI 機能をまとめてオフにできる設定が追加",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPZXRiU1poT0xqZTBJY19CcHFRVzZ3OFVDSzI2bmFDZHJTUE9WYk9MaW5vZjRZNEZUUDJoLWppd3FqMmRzS2lUelN0Ym1DRzhvVmpyWExzdm9hTTBYM1E?oc=5",
-   "source": "CGinterest",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:41:14.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "政府システム開発にAI活用指針 デジタル庁、確定テストの改変禁止と権限設定例を明示",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mM3h0anhtMVlrWDdtVVFWb2o3UzZzNkFhdHlkQ3NyRmliSGxpMHRPUnlDaE5XNVdad3dzeU9Lc2t3anRiLU9xclVDVmJRZWZrSzRoVXJYdG10NEp4N0JwcmtFN2E3Z0pOcHF0eVJ1QURrdi1H?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:39:26.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "北国銀、社内QAシステムを開発 ナレッジ検索・活用高度化",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pYXdNWlJtamM4cHUwQkRHaExSLXhiRS1NRDFtNGNGR0lLelRYWVNTamw1aVh6M0dZNVplc1hlTWx4NGctbV9BanRqNUlGYmt1TDlUTW9R?oc=5",
-   "source": "ニッキンONLINE",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:38:00.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "AI攻撃で防御体系崩壊の危機…企業、来年第1四半期の「AIセキュリティ点検・PQC移行」が急務",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKOXF4SG16eVBEWmpvRlJ3YmFVZG54WFdWdnFyZTc4UDBxZUZ5eUFFUzdqVXQxaXViSnA4U2c5ZGdwcHY0X19XM1NHTk5XeWpaYzJQUm1LQ1pqazdBTUV6WXFVcGxMdEJWZWtpZzFibDF6NTYt?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:35:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "メタ、動画・画像生成AI「Muse Video 2」と「Muse Image 2」提供開始（あたらしい経済）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q0RSSjN4QU03RTF6S3o5bWZVcm5NQ1kxYzk0ZnpDZExjVzdYY09qUE1PRHVXRHMxb2QybWJWdE9OcS1nT1kyU0h5Ny0wRWNTVmNqOXFLWTIwOG0tNDk3ZWNaeEloNkQtTTc1WTRfRVdka25EWmtpeG9kSW0ydnM?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:24:46.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "ソフトバンク、福岡・天神に九州の中核拠点 西鉄とAIやロボットの活用を検討（ケータイ Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TM2VESzE4NW93ZW1MNmhJMkhxdnAydjBCTDlHU25EQ0NLdVRMYTlacUljVl82M0xYcVBpenhSUzNLQnp0OTNmT0FBVGFmcTVSdXdZQTlSdDcwZEdMbjNjNXlfejYzcTBsLTFzT3hhekFyTFhNSXBXeElqcXJOa1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:16:00.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "三菱ＵＦＪも中小向け金融 デジタル活用、ＡＩで助言",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNmwxNVVnN201cERDb2xVelZ6ZnFMYnFCSUlGZ053N013am9lblFjbTdvT3dWZkdLMkJCaThVbmFlRXc2M1hwWW5DTnQ3YWFDMDdFZmEzcUw?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T07:14:00.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
-   "date": "2026-12-17T05:00:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
-   "date": "2026-12-17T05:00:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "How MIXI uses Codex to test games and help employees build software",
-   "link": "https://www.youtube.com/watch?v=UOM938uBhm0",
-   "source": "▶ OpenAI",
-   "lang": "en",
-   "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no progra…",
-   "date": "2026-12-17T04:55:00.000Z",
-   "cats": [
-    "video"
-   ],
-   "thumb": "https://i.ytimg.com/vi/UOM938uBhm0/mqdefault.jpg"
-  },
-  {
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "date": "2026-12-17T04:53:24.000Z",
-   "cats": [
-    "biz",
-    "howto"
-   ]
-  },
-  {
-   "title": "ChatGPTに「PayPayプラグイン」 会話に合わせてPayPayクーポン提案、ワンタップで獲得",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
-   "date": "2026-12-17T02:37:24.000Z",
-   "cats": []
-  },
-  {
-   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計…",
-   "date": "2026-12-17T01:57:52.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "「ZETA VOICE」、導入先のレビュー・Q＆A投稿数が1850万件突破 約1カ月半で50万件増加、蓄積ペースは約2倍",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5paERXS0RoT09iMk9WNnRpUEpuYnZ1QWZ4SnhqQ05hRFFLOURNRUJjazczdVR4R1FENm5fVGpUQm5HV3RncFFFRzYzdW1hVl9kOVFHdkZB?oc=5",
-   "source": "日本ネット経済新聞",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:33:54.000Z",
-   "cats": []
-  },
-  {
-   "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nS050a1RjWDJIYmlTRlRDMnZMelVOcHZCZ19HUTFiZThqa25OeFhOdjVQeUJzVG44WWhlS05lWUxrc2NkYzN6bjZKTXNCYk1LR3RfdWx3c2NsaklfVWF1aGh3cw?oc=5",
-   "source": "PC Watch",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:33:05.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "グーグル1600億円和解 子どもにAI、米当局提訴",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Dal95UVJfejNGMlJLMWhueEJ6bDY3dnk1RVM4SHpCWkp4ODdWYy1mOVEwSTUwV19ST0F2NTBVWW5ab2MyYTNBVUZ4eFlfWDh6OTFSbjBfQkxiQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:32:53.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "ランスタッド、2027年の働き方を展望する報告書「職場環境予測 2027」を発表 AI活用が組織やキャリアの再設計を促すと分析",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWwtalhNb25FczFkSlhQQzFoQUUzUFRwVld1VmlzbHRPcGxZLW1YbXFDUkJOekwtLWlYN3lZa0RzU3lDZllkV0JUb2ExTjZjYldlSVBHWVJWY0hfc2hyN1NuMHoyYU9QWVYzNjhmZlhDRFludDVWc3VEOGxmSGtTcmc3d24yUQ?oc=5",
-   "source": "月刊「事業構想」オンライン",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:32:30.000Z",
-   "cats": [
-    "new",
-    "howto"
-   ]
-  },
-  {
-   "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
-   "date": "2026-12-17T01:26:43.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uOE9TVWpKdnZNQ21IdE5KVmVGdkNLZXVwVkpaNzc2dG9aelR4cmJHU0E0a0lERlNBRTVj?oc=5",
-   "source": "Howl.Link",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:25:25.000Z",
-   "cats": []
-  },
-  {
-   "title": "グーグル１６００億円和解",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80MGRES05Gc2JsMnVjdlVuQzZtUHdmS1lkb1BWUXFhRjFqZXM2eDNBeTlHMERNU1pucUZYSVJIMkE0Z053dGplWEZ6ekRodzZnMmUzcXhZMA?oc=5",
-   "source": "埼玉新聞",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:23:00.000Z",
-   "cats": [
-    "biz"
-   ]
-  },
-  {
-   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
-   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
-   "date": "2026-12-17T01:20:39.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "Google Workspace Business版にGemini、有効化前に確かめたい条件",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jTE5QT1BPVE9uU2JLTVAxV0JrbEcyc01hMUVtYy1ad0NJV0VqRlVlYzdPb0prX3ZsQlc3V1V3TWVPdw?oc=5",
-   "source": "BOXIL",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:14:17.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "date": "2026-12-17T01:09:22.000Z",
-   "cats": []
-  },
-  {
-   "title": "Gemini Live 1 vs Gemini 3.8 Live：価格は4倍、14ポイントの差",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UbE40cnFkdjlaOGNJdEhtaVhOVDQ1X1lQVDktb1oxeThGUklzQUUwU240TjFTY0lZdDdsVzNUZmZyaUdNc2oxNkpHeGlaWU01cUdkMnZvbHhWVGJPclhHdGR1MUNEZVVQc2pOTnBOTGttS3lR?oc=5",
-   "source": "OrcaRouter",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:06:34.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "Gemini Live 1 vs Sesame Preview：2つの無料音声、1つのAPI",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YdF9xQUtrQjFPbE5yNmZQclloSmhUc1pmeTRqWHJ1Ulo3UmFEOGFfLUNZMFJLaTdCdTc3Q0R3U01WZnBDWFFiTDlORHR1ODRGVzhnWXJ4dFFIMG5pMGNxaVhNQ3pWUV83RG5rWXMzNEJ3V2s?oc=5",
-   "source": "OrcaRouter",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:05:45.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "Gemini Live 1 対 GPT-Live-1：2027年6月の期限",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PZDlPUmdXdUUzektZOGc5YW4zVWluZ050bGo3R2swOGlaUmNyS3M2Q3YyZ3p6ZF9Fbkd1Q21sdTZjYTlsU2RTa1JHc21rSE1qR2xFQXJHUGxCWWFpQnhRaDBiUV9WeEV5cmxSc3BB?oc=5",
-   "source": "OrcaRouter",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:04:38.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "ストリート、教育業界の検索広告で「AI」訴求が半年で2.4倍に増加",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hanRlM1M3MnNFWmVRNmJBblRuM1ExejdwQjhCZVJvamNkQzJGZUI0ZHFGaGhSRWtXbVhMZGRpVzBQWEV1Z2MyMDFOdFpRUkdqeDdjY29n?oc=5",
-   "source": "ICT教育ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:04:37.000Z",
-   "cats": []
-  },
-  {
-   "title": "AIを活用する管理職の6割超がプレイング業務の「負担軽減」を実感= AtWILL調べ=",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52YklxQUlEd3REdVFqZUpqVldmYUU4WmNWSldUYzE2YVNMM2I4bG5Rdnowd3gyaVZaSVd2NmNXcDNJejc2N3BQQ2F3cm9GRWNEZWl6dW9zRQ?oc=5",
-   "source": "ICT教育ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:04:27.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "Gemini Live 1、Geminiアプリで無料提供開始：Duplex 1はAPI専用のまま",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkRjblo2X3RSY3RfSHUwUUpLekdKMmFkdng0eHMyYlY2VjNxSVZ4c2xBeXloX25mMlJUNmFkc0lqZ3hxQjQtLXQteWxhRnhCeEVBb3hOOTZ4TWlmdzY4WHh0cVYydzRKU01ZWjFBZ3Y3UW5PY0lFblA0RnlyUUxzVFF3?oc=5",
-   "source": "OrcaRouter",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:03:37.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "1/19 オンライン開催：【EC×Claude実践道場】Claudeに任せたEC運営、１か月でどう変わった？ AIの波に乗り遅れないための次の一手",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lWm8zRE1MSGZYUDBxcVp5U2hsSUdGUC13ZXVMX0EwNS13NlRlX09mSHM0dm9QRGszMnRJNm1fY0NWV1FkNl9jTklOM2ZKdjNUd1h6TnpHcw?oc=5",
-   "source": "コマースピック",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:00:35.000Z",
-   "cats": [
-    "new"
-   ]
-  },
-  {
-   "title": "竹田綜合病院、電子カルテと「ユビー生成AI」を連携しAXを加速、医師・看護師への活用拡大へ",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HWV9vOGIzeF9yajh5VDlXcUhWMlFRX0V5cVl6cVJsc2tnWkNsY1NxZ1ltVi00VzJtZm53ZFpDZ3ExWjRfeExnS1Z3VnJJWktDOUIzRXpNb0xWdWZmX3lwNjdfQ1k0akZ2dlE?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:00:02.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "グロービスが「AIウェイ」に込めた想い AI時代だからこそ、人の可能性を信じる",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdUw2aVhHbEkyMGlrc0RvTGc4QWZpMGJJbVQzLWxpMjZWb3V6RXp5ZHU5MkhFRFAxUllTNU5ieFdtX0VhLVFLYVQ4QWlYUlFfNzJoMXAzNWp6NDhwb0E?oc=5",
-   "source": "沖縄タイムス社",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:00:00.000Z",
-   "cats": []
-  },
-  {
-   "title": "帯広で半導体セミナー、AI活用探る スマート農業への活用も",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqSXBqWmQ4OTVKbDd1LVpLRTRCTVJUVExSMXhNdXVEV2JkM2ZoUllBY3llaHNJMUE5azFJbVM2cDBUWHJNR1UzRGh2SQ?oc=5",
-   "source": "47NEWS",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:00:00.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "ChatGPTやMicrosoft Copilotなどと 業務ツールをつなぐ「X-Buddy」を発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxVmltUllRbU5FNW9Zdjl1RFlKZHppelZ4eDNIdVlZczZKZHhsbVFGVzN4aG4xS0xnWEdabHNFcFlUUldaZlAzNmNSLTU0c1k?oc=5",
-   "source": "Newscast.jp",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T01:00:00.000Z",
-   "cats": [
-    "new",
-    "howto"
-   ]
-  },
-  {
-   "title": "コニカミノルタジャパン、セミナー「多様な子どもたちの学びを支えるには？」オンデマンド配信開始",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tbzdMb2NVMUZiTFdEMEo0emthSk1raUozYmtsS2QwWjk1b2czb05iUTlXaER6WkhoZzlMWGJ0V1FsRWZQVEtnbDVXSXRjVU5TZE5Yc2p5VF9MZktR?oc=5",
-   "source": "ICT教育ニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T00:59:34.000Z",
-   "cats": []
-  },
-  {
-   "title": "NEC、AI活用でシステム開発人材を再配置へ 管理職の業務時間半減も目指す",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbHphMmFMaHVUWXpUM0ZWenh4c3BuOTNyMXkyWFIyNXI4eGp0N3lMWl9aV1BTV0RrNmJyMU1jLVJjZmF5elpEWHFRSkJZR196YzVzclVBNVJOcEZjaUVaTkdIYXVBNHo4c0VGSmV6dzhoVVpWM2FV0gF8QVVfeXFMTkEzRERkNWE3d2ZvRndIU3VZbTVfazRHc1BIa1U0UGhzR3hPRVlvMk9ZNjB0N2xOd0pWMjl3eHBDUGwzb2hfWFZodVlRV0w2VERKaHAwbEZDdmY2WjBLWklvbExWRnJ1ODJfaFZiS0c0R1FQbzVSMkhqMWdQYg?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T00:59:00.000Z",
-   "cats": [
-    "howto"
-   ]
-  },
-  {
-   "title": "Character.AI、より高額な入札を退けたアプリ売却を裁判所が承認",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTndOclVod0VFbUtITWprajlSQ1k0dXlfRHNUVVoyQ0hwWjJKMTQtbHRnMGpoWDdTSlJ3MGM4Qk1XdndUSExBcm1halROcXNnRjVXU2RkeHF0SWZCcmNHWkg1UDB5QXpxVmY3cjJoa2V3N3ZCQ3dHZTR5ZUJ2OU0xQTFzWS11LWI5TmpZbWJHUzc2aTQ?oc=5",
-   "source": "Unite.AI",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T00:52:05.000Z",
-   "cats": []
-  },
-  {
-   "title": "G検定合格者2,000名を目指す千葉銀行グループ、学びを現場の実践へ",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVTBzaFJBcENYN1BtZkpxMXRwTE1nVzlZVlQ2bGRHX2x5eENvXzV6ZjVTX1ZMQlk0YnFlbUV0STJtM1ZyekpsWWI0SWRsUQ?oc=5",
-   "source": "https://www.jdla.org/",
-   "lang": "ja",
-   "summary": "",
-   "date": "2026-12-17T00:46:57.000Z",
-   "cats": []
   }
  ]
 }
